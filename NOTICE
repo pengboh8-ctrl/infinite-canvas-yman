@@ -1,0 +1,23 @@
+YMan Infinite Canvas distribution notice
+
+This repository is a modified distribution of Infinite Canvas.
+
+Original project:
+https://github.com/basketikun/infinite-canvas
+
+Original upstream Git remote:
+https://github.com/basketikun/infinite-canvas.git
+
+Upstream commit used as the base when this local distribution was prepared:
+68aca6f feat(toolbar): enhance image node hover toolbar with new tools and settings modal
+
+License:
+GNU Affero General Public License v3.0. See LICENSE.
+
+Local/YMan changes include:
+- Sub2API bridge route for using a user's own Sub2 image API key.
+- Automatic Sub2 API key configuration for the canvas frontend.
+- YMan deployment compose changes for the local reverse-proxy port.
+- Removal of visible docs/version/GitHub shortcuts from the YMan-facing UI.
+
+This notice is provided to preserve the original upstream attribution.

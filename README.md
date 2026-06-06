@@ -1,3 +1,11 @@
+> YMan modified distribution notice
+>
+> This repository is based on the original open-source project:
+> https://github.com/basketikun/infinite-canvas
+>
+> License: GNU Affero General Public License v3.0. See `LICENSE`.
+> Additional attribution and change notes are recorded in `NOTICE`.
+
 <p align="center">
   <img src="web/public/logo.svg" width="96" alt="infinite-canvas logo">
 </p>

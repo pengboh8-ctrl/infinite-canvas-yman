@@ -1,11 +1,11 @@
 services:
   app:
-    image: ghcr.io/basketikun/infinite-canvas:latest
+    image: infinite-canvas:sub2-bridge
     container_name: infinite-canvas
     env_file:
       - .env
     volumes:
       - ./data:/app/data
     ports:
-      - "3000:3000"
+      - "127.0.0.1:3004:3000"
     restart: unless-stopped
